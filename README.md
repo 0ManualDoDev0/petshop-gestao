@@ -1,4 +1,4 @@
-# 🐾 PetShop Gestão
+#  PetShop Gestão
 
 <img src="https://github.com/0ManualDoDev0/petshop-gestao/actions/workflows/ci.yml/badge.svg" alt="CI"/>
 <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License MIT"/>
@@ -9,7 +9,7 @@ Sistema completo de gestão para petshop com banho, tosa, hotel e táxi dog.
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - ✅ Autenticação JWT com controle por perfil
 - ✅ Agenda de serviços (banho, tosa, táxi dog)
@@ -21,7 +21,7 @@ Sistema completo de gestão para petshop com banho, tosa, hotel e táxi dog.
 
 ---
 
-## 🚀 Stack
+##  Stack
 
 | Camada   | Tecnologia          |
 |----------|---------------------|
@@ -34,7 +34,7 @@ Sistema completo de gestão para petshop com banho, tosa, hotel e táxi dog.
 
 ---
 
-## ⚙️ Rodando localmente
+##  Rodando localmente
 
 ```bash
 git clone https://github.com/0ManualDoDev0/petshop-gestao.git
@@ -49,7 +49,7 @@ Acesse: `http://localhost:3000/dashboard.html`
 
 ---
 
-## 🗂️ Estrutura
+##  Estrutura
 
 ```
 petshop-gestao/
@@ -68,7 +68,7 @@ petshop-gestao/
 
 ---
 
-## 🔒 Segurança
+##  Segurança
 
 | Medida | Implementação |
 |---|---|
@@ -83,7 +83,7 @@ Encontrou uma vulnerabilidade? Veja [SECURITY.md](./SECURITY.md).
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [x] API REST completa com NestJS
 - [x] Dashboard web em tempo real
@@ -95,4 +95,4 @@ Encontrou uma vulnerabilidade? Veja [SECURITY.md](./SECURITY.md).
 
 ---
 
-## 📄 Licença
+##  Licença
