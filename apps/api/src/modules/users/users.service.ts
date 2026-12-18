@@ -28,10 +28,10 @@ export class UsersService {
   }
 
   async update(id: string, data: any) {
-    const { role, passwordHash, isActive, ...safe } = data;
+    const { role, passwordHash, isActive, password, ...safe } = data;
     const payload: any = { ...safe };
-    if (data.password) {
-      payload.passwordHash = await bcrypt.hash(data.password, 12);
+    if (password) {
+      payload.passwordHash = await bcrypt.hash(password, 12);
     }
     return this.prisma.user.update({
       where: { id },
