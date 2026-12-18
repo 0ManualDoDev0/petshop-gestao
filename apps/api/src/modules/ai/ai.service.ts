@@ -18,7 +18,7 @@ export class AiService {
       },
       body: JSON.stringify({
         model: 'claude-sonnet-5-5',
-        max_tokens: 2000,
+        max_tokens: 4000,
         messages: [{ role: 'user', content: prompt }],
       }),
     });
@@ -29,7 +29,10 @@ export class AiService {
     }
 
     const json: any = await res.json();
-    const analysis: string = json.content?.[0]?.text ?? '';
+    const analysis: string = (json.content ?? [])
+      .filter((block: any) => block?.type === 'text')
+      .map((block: any) => block.text ?? '')
+      .join('');
     return { analysis };
   }
 }
